@@ -1,0 +1,1 @@
+Merhaba, ben Muhammed Samet Kaya. Yazılım dünyasına güçlü bir adım atmak ve ekip çalışmalarında daha profesyonel ilerlemek için bu kampa katıldım. Kamp boyunca Git ve GitHub süreçlerine tam anlamıyla hakim olarak öğrendiklerimi gerçek projelerde uygulamayı hedefliyorum.
